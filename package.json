@@ -1,0 +1,5 @@
+{
+  "name": "velmoxia-sky-accuracy",
+  "private": true,
+  "dependencies": { "astronomy-engine": "2.1.19" }
+}

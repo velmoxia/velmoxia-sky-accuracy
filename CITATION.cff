@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this test, please cite it as below."
+title: "Velmoxia Sky Accuracy: astronomy-engine vs NASA JPL DE421, 1900-2049"
+type: dataset
+authors:
+  - family-names: "Ramos Coelho"
+    given-names: "Bernardo"
+    affiliation: "Velmoxia"
+version: "1.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+url: "https://velmoxia.com/signos/"
+repository-code: "https://github.com/velmoxia/velmoxia-sky-accuracy"
+keywords:
+  - ephemeris
+  - astronomy
+  - accuracy
+  - zodiac
+  - constellations
+  - JPL DE421
