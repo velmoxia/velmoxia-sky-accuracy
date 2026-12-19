@@ -1,5 +1,7 @@
 # Velmoxia Sky Accuracy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25421044.svg)](https://doi.org/10.5281/zenodo.25421044)
+
 **How accurate is the sky we show? We checked against NASA.**
 
 Velmoxia publishes the daily sky (Sun, Moon, planets, signs, real constellations, ascendant) on
@@ -81,7 +83,11 @@ python3 cmp_events.py          # compare with JPL DE421 -> CSV file
 
 ## Licence and citation
 
-Data and text: CC BY 4.0. Scripts: MIT. Please cite with the DOI shown on the Zenodo badge (see `CITATION.cff`).
+Data and text: CC BY 4.0. Scripts: MIT. Please cite:
+
+> Ramos Coelho, B. (2026). *Velmoxia Sky Accuracy: astronomy-engine vs NASA JPL DE421, 1900-2049* (v1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25421044
+
+DOI for all versions: [10.5281/zenodo.25421043](https://doi.org/10.5281/zenodo.25421043).
 
 Author: Bernardo Ramos Coelho, Velmoxia, 2026.
 
